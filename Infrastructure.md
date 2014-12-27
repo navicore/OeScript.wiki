@@ -14,7 +14,7 @@ TODO: publish the scaladoc output to the gh-pages branch.
 
 ### Issues Tracking
 
-Starting out with the github issues area.
+Starting out with the github [issues](https://github.com/navicore/OeScript/issues) area.
 
 ### Build Tools
 
