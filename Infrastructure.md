@@ -1,4 +1,4 @@
-[https://github.com/navicore/OeScript/blob/master/docs/diagrams/tmp/infrastructure.png](OeScript Project Infrastructure)
+[OeScript Project Infrastructure](https://github.com/navicore/OeScript/blob/master/docs/diagrams/tmp/infrastructure.png)
 
 ### SCM
 
