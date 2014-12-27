@@ -8,7 +8,7 @@ https://github.com/navicore/OeScript
 
 ### Documentation
 
-Starting out here at the github wiki.
+Here at the github wiki.
 
 TODO: publish the scaladoc output to the gh-pages branch.
 
