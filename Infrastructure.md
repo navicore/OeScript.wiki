@@ -52,3 +52,12 @@ docker run -it navicore/oescript bash
 ```
 
 The images contain just the super jars from the sbt assembly task and the openjdk jre - no bloat due to compiling tools like jdk, gcc, etc...
+
+```
+FROM pallet/ubuntu-nodoc
+RUN DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends openjdk-7-jre-headless
+RUN apt-get -y autoremove
+RUN apt-get -y autoclean
+RUN apt-get -y clean
+ADD target/scala-2.11/oescript-http-assembly-* /opt/oescript/bin/
+```
