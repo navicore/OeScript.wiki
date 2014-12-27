@@ -1,6 +1,6 @@
 ## Welcome to the OeScript Wiki!
 
-1. [[Intro|Intro]]
+1. [[About|About]]
 
 1. [[Project License | License]]
 
