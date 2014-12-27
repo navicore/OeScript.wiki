@@ -1,0 +1,27 @@
+### SCM
+
+Using git of coarse.
+
+https://github.com/navicore/OeScript
+
+### Documentation
+
+Starting out here at the github wiki.
+
+TODO: publish the scaladoc output to the gh-pages branch.
+
+### Issues Tracking
+
+Starting out with the github issues area.
+
+### Build Tools
+
+Using [sbt](http://www.scala-sbt.org/).  Also using [Wart Remover](https://github.com/puffnfresh/wartremover) Scala lint tool with aggressive settings.
+
+### Continous Integration
+
+Using [Travis CI](https://travis-ci.org/navicore/OeScript).  Builds are triggered on pull requests and on merges to master.
+
+### Binary Artifacts
+
+Using [Bintray](https://bintray.com/navicore/maven).  Publishing to Bintray occurs when a new tag is applied to the github repo.
