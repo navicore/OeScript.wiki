@@ -50,3 +50,5 @@ cd http
 docker build -t navicore/oescript:latest .
 docker run -it navicore/oescript bash
 ```
+
+The images contain just the super jars from the sbt assembly task and the openjdk jre - no bloat due to compiling tools like jdk, gcc, etc...
