@@ -1,3 +1,5 @@
+[https://github.com/navicore/OeScript/blob/master/docs/diagrams/tmp/infrastructure.png](OeScript Project Infrastructure)
+
 ### SCM
 
 Using git of coarse.
