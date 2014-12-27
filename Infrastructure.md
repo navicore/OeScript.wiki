@@ -22,6 +22,8 @@ Using [sbt](http://www.scala-sbt.org/).  Also using [Wart Remover](https://githu
 
 ### Continous Integration
 
+[![Build Status](https://travis-ci.org/navicore/OeScript.svg?branch=master)](https://travis-ci.org/navicore/OeScript)
+
 Using [Travis CI](https://travis-ci.org/navicore/OeScript).  Builds are triggered on pull requests and on merges to master.
 
 ### Binary Artifacts
