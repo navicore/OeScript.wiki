@@ -28,6 +28,9 @@ Using [Travis CI](https://travis-ci.org/navicore/OeScript).  Builds are triggere
 
 Using [Bintray](https://bintray.com/navicore/maven).  Publishing to Bintray occurs when a new tag is applied to the github repo.
 
+Using [bintray-sbt](https://github.com/softprops/bintray-sbt).
+
+and this `.travis.yml` stanza
 ```
 after_success: 
   - >
