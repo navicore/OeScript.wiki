@@ -28,6 +28,15 @@ Using [Travis CI](https://travis-ci.org/navicore/OeScript).  Builds are triggere
 
 Using [Bintray](https://bintray.com/navicore/maven).  Publishing to Bintray occurs when a new tag is applied to the github repo.
 
+```
+after_success: 
+  - >
+    test "${TRAVIS_PULL_REQUEST}" = 'false' && 
+    test "${TRAVIS_TAG}" && 
+    sh "$TRAVIS_BUILD_DIR/.travis.credentials.sh" && 
+    sbt publish
+```
+
 ### Linux Containers
 
 Find containers on [Docker Hub](https://registry.hub.docker.com/u/navicore/oescript/).  The CI system is not yet publishing containers.  When Travis lets us publish containers (or just invoke "sudo docker" commands from sbt), we will automate.  For now, there are docker files in the repos that let you create smallish clean images from your builds.
