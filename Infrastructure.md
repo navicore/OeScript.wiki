@@ -42,7 +42,7 @@ after_success:
 
 ### Linux Containers
 
-Find containers on [Docker Hub](https://registry.hub.docker.com/u/navicore/oescript/).  The CI system is not yet publishing containers.  When Travis lets us publish containers (or just invoke "sudo docker" commands from sbt), we will automate.  For now, there are docker files in the repos that let you create smallish clean images from your builds.
+Find the OeScript containers on [Docker Hub](https://registry.hub.docker.com/u/navicore/oescript/).  The CI system is not yet publishing containers.  When Travis lets us publish containers (or just invoke "sudo docker" commands from sbt), we will automate.  For now, there are docker files in the repos that let you create smallish clean images from your builds.
 
 ```
 sbt clean assembly
