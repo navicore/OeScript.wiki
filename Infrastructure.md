@@ -48,7 +48,7 @@ after_success:
 
 ### Linux Containers
 
-Find the OeScript containers on [Docker Hub](https://registry.hub.docker.com/u/navicore/).  The CI system is not yet publishing containers.  When Travis lets us publish containers using their secure-ish hashed credentials, we will automate.  For now, sbt using []() will build and publish containers.
+Find the OeScript containers on [Docker Hub](https://registry.hub.docker.com/u/navicore/).  The CI system is not yet publishing containers.  When Travis lets us publish containers using their secure-ish hashed credentials, we will automate.  For now, sbt using [sbt docker](https://github.com/marcuslonnberg/sbt-docker) will build and publish containers.
 ```
 sbt clean docker
 ```
