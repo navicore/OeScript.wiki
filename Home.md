@@ -1,6 +1,6 @@
 ## Welcome to the OeScript Wiki
 
-[OeScript](https://github.com/navicore/OeScript) is a tuplespace [coordination language](http://en.wikipedia.org/wiki/Linda_(coordination_language)) implementation with the addition of content attachments and a non-blocking API.
+[OeScript](https://github.com/navicore/OeScript) is a tuplespace [coordination language](http://en.wikipedia.org/wiki/Linda_(coordination_language)) implementation with the additional features "Content Attachments" and "Non-Blocking API".
 
 This is my third implementation of OeScript.  The first was in 2004 in Java.  The second was in 2009 in C.  Both were embeddable libraries.  The C implementation supported many different language bindings.
 
