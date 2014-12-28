@@ -55,12 +55,14 @@ Find the OeScript containers on [Docker Hub](https://registry.hub.docker.com/u/n
 2. `sbt clean docker`
 
 to push:
+
 ```
 docker login
 sbt dockerPush
 ```
 
 to build and push:
+
 ```
 docker login
 sbt dockerBuildAndPush
