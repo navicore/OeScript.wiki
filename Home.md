@@ -1,4 +1,4 @@
-## Welcome to the OeScript Wiki
+## Welcome
 
 [OeScript](https://github.com/navicore/OeScript) is a tuplespace [coordination language](http://en.wikipedia.org/wiki/Linda_(coordination_language)) implementation with the additional features "Content Attachments" and "Non-Blocking API".
 
