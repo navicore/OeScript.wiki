@@ -5,11 +5,7 @@
 <img src="https://github.com/navicore/OeScript/blob/master/docs/diagrams/tmp/space.png"
  alt="Snowplow logo" title="Snowplow" align="right" />
 
-This is my third implementation of OeScript.  The first was in 2004 in Java.  The [second](https://github.com/navicore/oescript_c) was in 2009 in C.  Both were embeddable libraries.  The C implementation supported many different language bindings.
 
-The first two OeScript implementations started out as [DSL](http://en.wikipedia.org/wiki/Domain-specific_language) API implementations similar to the way SQL is used from within host languages or as Javascript is used from within HTML, hence the "Script" in the name. This new OeScript implementation is realized as a code API rather than as a DSL.
-
-This third implementation is implemented in the [Scala](http://www.scala-lang.org/) programming language and will use current cloud technology.
 
 There are serious challenges to building OeScript.  Tuplespaces that support future matching tend to have non-deterministic performance as the number of entries grow, are prone to race conditions and performance issues around the exclusive control of objects required by the "take" operator within a transaction, support for duplicates required by the "space as a bag" metaphor requires different indexing logic, etc...
 
