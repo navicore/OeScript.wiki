@@ -1,6 +1,8 @@
 ## Welcome
 
-[OeScript](https://github.com/navicore/OeScript) is a networked tuplespace [coordination language](http://en.wikipedia.org/wiki/Linda_(coordination_language)) implementation with the additional feature of "Content Attachments".
+[OeScript](https://github.com/navicore/OeScript) is a networked tuplespace [coordination language](http://en.wikipedia.org/wiki/Linda_(coordination_language)) implementation supporting "read", "write", "take", leases, and transactions, but with the additional feature of "Content Attachments".
+
+![Process Coordination](https://github.com/navicore/OeScript/blob/master/docs/diagrams/tmp/space.png)
 
 This is my third implementation of OeScript.  The first was in 2004 in Java.  The [second](https://github.com/navicore/oescript_c) was in 2009 in C.  Both were embeddable libraries.  The C implementation supported many different language bindings.
 
