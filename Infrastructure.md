@@ -48,14 +48,18 @@ after_success:
 
 ### Linux Containers
 
-Find the OeScript containers on [Docker Hub](https://registry.hub.docker.com/u/navicore/oescript/).  The CI system is not yet publishing containers.  When Travis lets us publish containers (or just invoke "sudo docker" commands from sbt), we will automate.  For now, there are docker files in the repos that let you create smallish clean images from your builds.
+Find the OeScript containers on [Docker Hub](https://registry.hub.docker.com/u/navicore/).  The CI system is not yet publishing containers.  When Travis lets us publish containers using their secure-ish hashed credentials, we will automate.  For now, sbt using []() will build and publish containers.
+```
+sbt clean docker
+```
 
+to push:
 ```
-sbt clean assembly
-cd http
-docker build -t navicore/oescript:latest .
-docker run -it navicore/oescript bash
+docker login
+sbt dockerBuildAndPush
 ```
+
+If you wish to make your own Dockerfile from the build system, you can find the sbt plugin's working image at `http/target/docker/Dockerfile` after you run `sbt docker`
 
 The images contain just the super jars from the sbt assembly task and the openjdk jre - no bloat due to compiling tools like jdk, gcc, etc...
 
