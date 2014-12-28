@@ -12,7 +12,7 @@ There are serious challenges to building OeScript.  Tuplespaces have been implem
 
 The primary purpose of the project is to learn.  The secondary purpose comes from the fact that I really want to program using OeScript - this is something I want to exist so that I can use it.
 
-If you see anything interesting here, have questions, want to help, then please [[talk to us | Talk to Us]]!
+If you see anything interesting here, have questions, want to help, then please [[talk to us | Talk to Us]] !
 
 ## A Reason to Watch
 
