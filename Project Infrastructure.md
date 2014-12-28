@@ -63,7 +63,7 @@ _note, sbt is hard set to publish the the navicore repo, TODO: query docker for 
 
 If you wish to make your own Dockerfile from the build system, you can use sbt-docker's generated Dockerfile as a starting point.  Find the sbt plugin's working image at `http/target/docker/Dockerfile` after you run `sbt docker`.
 
-The images contain just the super jars from the sbt assembly task and the openjdk jre - no bloat due to compiling tools like jdk, gcc, etc...
+The images contain just the superjars from the sbt assembly task and the openjdk jre - no bloat due to compiling tools like jdk, gcc, etc...
 
 ```
 FROM pallet/ubuntu-nodoc
