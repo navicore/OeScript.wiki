@@ -38,6 +38,6 @@ A bonus result will of coarse be realized if OeScript turns out to not be a wind
 
 ## Contents
 
-1. [[Project License | License]]
+1. [[Project License | Copyright and License]]
 
 1. [[Project Infrastructure | Project Infrastructure]]
