@@ -10,7 +10,7 @@ This third implementation is in Scala and will use current cloud technology.
 
 There are serious problems building OeScript.  Tuplespaces have been implemented over and over since the early 90s and they don't really work :)  There are challenges with non-deterministic performance as the number of entries in a space grows, as well as race conditions and performance issues around exclusive control of objects, etc...
 
-The primary purpose of the project is to learn.  The secondary purpose is that I really want to program using OeScript - this is something I want to exist.
+The primary purpose of the project is to learn.  The secondary purpose comes from the fact that I really want to program using OeScript - this is something I want to exist so that I can use it.
 
 ## A Reason to Watch
 
