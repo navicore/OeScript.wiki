@@ -28,11 +28,11 @@ Using [Travis CI](https://travis-ci.org/navicore/OeScript).  Builds are triggere
 
 ### Binary Artifacts
 
-<a href='https://bintray.com/navicore/maven/oescript-http/view?source=watch' alt='Get automatic notifications about new "oescript-http" versions'><img src='https://www.bintray.com/docs/images/bintray_badge_color.png'></a>
+<a href='https://bintray.com/navicore/maven/oescript_http/view?source=watch' alt='Get automatic notifications about new "oescript_http" versions'><img src='https://www.bintray.com/docs/images/bintray_badge_color.png'></a>
 
 Using [Bintray](https://bintray.com/navicore/maven).  Publishing to Bintray occurs when a new tag is applied to the github repo.
 
-[ ![Download](https://api.bintray.com/packages/navicore/maven/oescript-http/images/download.svg) ](https://bintray.com/navicore/maven/oescript-http/_latestVersion)
+[ ![Download](https://api.bintray.com/packages/navicore/maven/oescript_http/images/download.svg) ](https://bintray.com/navicore/maven/oescript-http/_latestVersion)
 
 Using [bintray-sbt](https://github.com/softprops/bintray-sbt).
 
