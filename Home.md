@@ -1,10 +1,10 @@
 ## Welcome to the OeScript Wiki
 
-OeScript is a tuplespace [coordination language](http://en.wikipedia.org/wiki/Linda_(coordination_language)) implementation with the addition of content attachments and a non-blocking API.
+[OeScript](https://github.com/navicore/OeScript) is a tuplespace [coordination language](http://en.wikipedia.org/wiki/Linda_(coordination_language)) implementation with the addition of content attachments and a non-blocking API.
 
 This is my third implementation of OeScript.  The first was in 2004 in Java.  The second was in 2009 in C.  Both were embeddable libraries.  The C implementation supported many different language bindings.
 
-It is realized in a code API rather than a DSL API but the first OeScript implementations started out as a DSL API, hence the "Script" in the name.
+It is realized in a code API rather than a [DSL](http://en.wikipedia.org/wiki/Domain-specific_language) API but the first OeScript implementations started out as a DSL API in the way SQL is a DSL, hence the "Script" in the name.
 
 This third implementation is in Scala and will use current cloud technology.
 
