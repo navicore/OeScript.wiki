@@ -6,7 +6,7 @@ This is my third implementation of OeScript.  The first was in 2004 in Java.  Th
 
 It is realized in a code API rather than a [DSL](http://en.wikipedia.org/wiki/Domain-specific_language) API but the first OeScript implementations started out as a DSL API in the way SQL is used from within host languages, hence the "Script" in the name.
 
-This third implementation is in Scala and will use current cloud technology.
+This third implementation is implemented in the [Scala](http://www.scala-lang.org/) programming language and will use current cloud technology.
 
 There are serious problems building OeScript.  Tuplespaces have been implemented over and over since the early 90s and they don't really work :)  There are challenges with non-deterministic performance as the number of entries in a space grows, as well as race conditions and performance issues around exclusive control of objects, etc...
 
