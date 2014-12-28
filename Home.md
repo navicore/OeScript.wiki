@@ -16,11 +16,21 @@ The primary purpose of the project is to learn.  The secondary purpose comes fro
 
 The minimal results from the project should be:
 
-* A cut-and-paste-reusable continuous integration example
-* Some best practices and lessons learned programming in Scala
-* Some useful core libraries
-* An evaluation of several big-data Open Source projects that will provide OeScript's runtime infrastructure
-* Documentation of my effort to "test at scale" - I will be applying for all the free credits at GCE, AWS, and Digital Ocean I can get and I will use them
+1. CI Example
+
+    A cut-and-paste-reusable continuous integration example
+
+1. Scala Example
+
+    Some best practices and lessons learned programming in Scala
+
+1. Product Evaluations
+
+    An evaluation of several big-data Open Source projects that will provide OeScript's runtime infrastructure
+
+1. "Test at Scale" Example
+
+    Documentation of my effort to "test at scale" - I will be applying for all the free credits at GCE, AWS, and Digital Ocean I can get and I will use them
 
 A bonus result will of coarse be realized if OeScript turns out to not be a windmill, to actually work - that it turns out to be a nice way to write parallel distributed programs.
 
