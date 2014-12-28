@@ -21,4 +21,3 @@ The result from the project should be a cut-and-paste-reusable continuous integr
 1. [[Project License | License]]
 
 1. [[Project Infrastructure | Project Infrastructure]]
-![OeScript Project Infrastructure](https://github.com/navicore/OeScript/blob/master/docs/diagrams/tmp/infrastructure.png)
