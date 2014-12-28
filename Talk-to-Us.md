@@ -1,10 +1,10 @@
-If you see anything interesting here, have questions, want to help, then please talk to us !
+If you see anything interesting here, have questions, want to help, then please talk to us via:
 
-## Via Twitter
+## Twitter
 
 [@navicore](https://twitter.com/navicore)
 
-## Via GitHub
+## GitHub
 
 [Issues](https://github.com/navicore/OeScript/issues)
 
