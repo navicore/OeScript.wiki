@@ -34,7 +34,7 @@ Using [Travis CI](https://travis-ci.org/navicore/OeScript).  Builds are triggere
 
 <a href='https://bintray.com/navicore/maven/oescript_http/view?source=watch' alt='Get automatic notifications about new "oescript_http" versions'><img src='https://www.bintray.com/docs/images/bintray_badge_color.png'></a>
 
-Using [Bintray](https://bintray.com/navicore/maven).  Publishing to Bintray occurs when a new tag is applied to the github repo.
+Using [Bintray](https://bintray.com/navicore/maven).  
 
 [ ![Download](https://api.bintray.com/packages/navicore/maven/oescript_http/images/download.svg) ](https://bintray.com/navicore/maven/oescript-http/_latestVersion)
 
@@ -49,6 +49,7 @@ after_success:
     sh "$TRAVIS_BUILD_DIR/.travis.credentials.sh" && 
     sbt publish
 ```
+Publishing to Bintray occurs when a new tag is applied to the github repo thanks to the above .travis.yml yaml stanza.
 
 ### Linux Containers
 
