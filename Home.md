@@ -14,7 +14,7 @@ The primary purpose of the project is to learn.  The secondary purpose comes fro
 
 ## A Reason to Watch
 
-The minimal results from the project should be:
+The minimal results from the OeScript project should be:
 
 1. CI Example
 
