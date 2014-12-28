@@ -1,1 +1,1 @@
-[[Home|Home]] | [[Talk to Us|Talk to Us]] | Copyright © 2014-2015 OnExtent, LLC
+[[Home|Home]] | [[Talk to Us|Talk to Us]] | Copyright © 2014-2015 Ed Sweeney
