@@ -58,6 +58,7 @@ to push:
 docker login
 sbt dockerBuildAndPush
 ```
+_note, sbt is hard set to publish the the navicore repo, TODO: query docker for login_
 
 If you wish to make your own Dockerfile from the build system, you can find the sbt plugin's working image at `http/target/docker/Dockerfile` after you run `sbt docker`
 
