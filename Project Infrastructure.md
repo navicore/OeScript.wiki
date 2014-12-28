@@ -49,9 +49,10 @@ after_success:
 ### Linux Containers
 
 Find the OeScript containers on [Docker Hub](https://registry.hub.docker.com/u/navicore/).  The CI system is not yet publishing containers.  When Travis lets us publish containers using their secure-ish hashed credentials, we will automate.  For now, sbt using [sbt docker](https://github.com/marcuslonnberg/sbt-docker) will build and publish containers.
-```
-sbt clean docker
-```
+
+1. checkout the repo to the version tag you want to containerize
+
+2. `sbt clean docker`
 
 to push:
 ```
@@ -60,7 +61,7 @@ sbt dockerBuildAndPush
 ```
 _note, sbt is hard set to publish the the navicore repo, TODO: query docker for login_
 
-If you wish to make your own Dockerfile from the build system, you can find the sbt plugin's working image at `http/target/docker/Dockerfile` after you run `sbt docker`.
+If you wish to make your own Dockerfile from the build system, you can use sbt-docker's generated Dockerfile as a starting point.  Find the sbt plugin's working image at `http/target/docker/Dockerfile` after you run `sbt docker`.
 
 The images contain just the super jars from the sbt assembly task and the openjdk jre - no bloat due to compiling tools like jdk, gcc, etc...
 
