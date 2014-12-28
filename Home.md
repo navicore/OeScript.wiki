@@ -14,7 +14,14 @@ The primary purpose of the project is to learn.  The secondary purpose comes fro
 
 ## A Reason to Watch
 
-The result from the project should be a cut-and-paste-reusable continuous integration example, some best practices and lessons learned programming in Scala, some useful core libraries.
+The minimal results from the project should be:
+
+* a cut-and-paste-reusable continuous integration example
+* some best practices and lessons learned programming in Scala
+* some useful core libraries
+* an evaluation of several big-data Open Source projects that will provide OeScript's runtime infrastructure
+
+A bonus result will of coarse be realized if OeScript turns out to not be a windmill, to actually work - that it turns out to be a nice way to write parallel distributed programs.
 
 ## Contents
 
