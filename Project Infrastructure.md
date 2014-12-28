@@ -57,6 +57,11 @@ Find the OeScript containers on [Docker Hub](https://registry.hub.docker.com/u/n
 to push:
 ```
 docker login
+sbt dockerPush
+```
+to build and push:
+```
+docker login
 sbt dockerBuildAndPush
 ```
 _note, sbt is hard set to publish the the navicore repo, TODO: query docker for login_
