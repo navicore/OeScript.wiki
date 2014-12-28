@@ -5,3 +5,4 @@
 1. [[Project License | License]]
 
 1. [[Project Infrastructure | Infrastructure]]
+![OeScript Project Infrastructure](https://github.com/navicore/OeScript/blob/master/docs/diagrams/tmp/infrastructure.png)
