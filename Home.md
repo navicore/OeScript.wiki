@@ -2,7 +2,7 @@
 
 [OeScript](https://github.com/navicore/OeScript) is a networked tuplespace [coordination language](http://en.wikipedia.org/wiki/Linda_(coordination_language)) implementation with the additional feature of "Content Attachments".
 
-This is my third implementation of OeScript.  The first was in 2004 in Java.  The second was in 2009 in C.  Both were embeddable libraries.  The C implementation supported many different language bindings.
+This is the third implementation of OeScript.  The first was in 2004 in Java.  The second was in 2009 in C.  Both were embeddable libraries.  The C implementation supported many different language bindings.
 
 OeScript is realized an a code API rather than a [DSL](http://en.wikipedia.org/wiki/Domain-specific_language) API but the first OeScript implementations started out as a DSL API in the way SQL is used from within host languages, hence the "Script" in the name.
 
