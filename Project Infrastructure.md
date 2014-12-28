@@ -76,6 +76,7 @@ If you wish to make your own Dockerfile from the build system, you can use sbt-d
 
 The images contain just the superjars from the sbt assembly task and the openjdk jre - no bloat due to compiling tools like jdk, gcc, etc...
 
+The Dockerfile that the sbt-docker settings were crafted after is:
 ```
 FROM pallet/ubuntu-nodoc
 RUN DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends openjdk-7-jre-headless
@@ -84,3 +85,5 @@ RUN apt-get -y autoclean
 RUN apt-get -y clean
 ADD target/scala-2.11/oescript-http-assembly-* /opt/oescript/bin/
 ```
+
+This image's size is about halfway between the size of a regular Ubuntu 14.04 image that that of a busybox image.
