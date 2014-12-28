@@ -50,18 +50,20 @@ after_success:
 
 Find the OeScript containers on [Docker Hub](https://registry.hub.docker.com/u/navicore/).  The CI system is not yet publishing containers.  When Travis lets us publish containers using their secure-ish hashed credentials, we will automate.  For now, sbt using [sbt docker](https://github.com/marcuslonnberg/sbt-docker) will build and publish containers.
 
+to build Docker image:
+
 1. checkout the repo to the version tag you want to containerize
 
 2. `sbt clean docker`
 
-to push:
+to push Docker image:
 
 ```
 docker login
 sbt dockerPush
 ```
 
-to build and push:
+to build and push Docker image:
 
 ```
 docker login
