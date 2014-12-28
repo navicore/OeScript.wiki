@@ -8,7 +8,7 @@ OeScript is realized an a code API rather than a [DSL](http://en.wikipedia.org/w
 
 This third implementation is implemented in the [Scala](http://www.scala-lang.org/) programming language and will use current cloud technology.
 
-There are serious challenges to building OeScript.  Tuplespaces have been implemented over and over since the early 90s and they don't really work :)  They tend to non-deterministic performance as the number of entries grow, experience race conditions and performance issues around exclusive control of objects, etc...
+There are serious challenges to building OeScript.  Tuplespaces have been implemented over and over since the early 90s and they don't really work :)  They tend to have non-deterministic performance as the number of entries grow, experience race conditions and performance issues around exclusive control of objects, etc...
 
 The primary purpose of the project is to learn.  The secondary purpose comes from the fact that I really want to program using OeScript - this is something I want to exist so that I can use it.
 
