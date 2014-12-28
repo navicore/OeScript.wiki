@@ -49,7 +49,7 @@ after_success:
     sh "$TRAVIS_BUILD_DIR/.travis.credentials.sh" && 
     sbt publish
 ```
-Publishing to Bintray occurs when a new tag is applied to the github repo thanks to the above "after_sucess" yaml stanza.
+Publishing to Bintray occurs when a new tag is applied to the github repo thanks to the above "after_sucess" yaml.
 
 ### Linux Containers
 
