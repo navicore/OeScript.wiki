@@ -37,7 +37,7 @@ Using [Bintray](https://bintray.com/navicore/maven).  Publishing to Bintray occu
 Using [bintray-sbt](https://github.com/softprops/bintray-sbt).
 
 and this `.travis.yml` stanza
-```
+```yaml
 after_success: 
   - >
     test "${TRAVIS_PULL_REQUEST}" = 'false' && 
