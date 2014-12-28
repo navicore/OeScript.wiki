@@ -11,7 +11,7 @@ The first two OeScript implementations started out as [DSL](http://en.wikipedia.
 
 This third implementation is implemented in the [Scala](http://www.scala-lang.org/) programming language and will use current cloud technology.
 
-There are serious challenges to building OeScript.  Tuplespaces have been implemented over and over since the early 90s and they don't really work :)  They tend to have non-deterministic performance as the number of entries grow, are prone to race conditions and performance issues around the exclusive control of objects, etc...
+There are serious challenges to building OeScript.  Tuplespaces that support future matching tend to have non-deterministic performance as the number of entries grow, are prone to race conditions and performance issues around the exclusive control of objects required by the "take" operator, etc...
 
 The primary purpose of the project is to learn.  The secondary purpose comes from the fact that I really want to program using OeScript - this is something I want to exist so that I can use it.
 
