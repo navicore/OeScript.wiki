@@ -90,4 +90,4 @@ This image's size is about halfway between the size of a regular Ubuntu 14.04 im
 
 ### Testing at Scale Infrastructure
 
-I'll be applying for any free [Google Compute Engine](https://cloud.google.com/compute/), [Amazon Web Services](http://aws.amazon.com/), and [Digital Ocean](https://www.digitalocean.com) credits I can get.  Containerized builds of the various Open Source infrastructure products will be published at [Docker Hub](https://hub.docker.com/u/navicore/).
+I'll be testing on [Google Compute Engine](https://cloud.google.com/compute/), [Amazon Web Services](http://aws.amazon.com/), and [Digital Ocean](https://www.digitalocean.com) with whatever credits I can get.  Containerized builds of the various Open Source infrastructure products will be published at [Docker Hub](https://hub.docker.com/u/navicore/).
