@@ -6,6 +6,6 @@ The first was in 2004 in Java in support of an XMPP presence protocol implementa
 
 The first two OeScript implementations started out as [DSL](http://en.wikipedia.org/wiki/Domain-specific_language) API implementations similar to the way SQL is used from within host languages or as Javascript is used from within HTML, hence the "Script" in the name. This new OeScript implementation is realized as a code API rather than as a DSL.
 
-This third implementation is implemented in the [Scala](http://www.scala-lang.org/) programming language and will use current cloud technology.
+This third implementation is implemented in the [Scala](http://www.scala-lang.org/) programming language and will use current large-scale data processing Open Source technologies.
 
 The "Oe" part of the name comes from the years I worked as an independent software developer under the name OnExtent, LLC.  Extent is an old mainframe disk space concept.
