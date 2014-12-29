@@ -1,5 +1,11 @@
 ## Welcome
 
+***
+
+_The OeScript software project is UNDER CONSTRUCTION and there is no working code yet.  Watch these pages starting Jan 1, 2015 as the system gets designed and built._
+
+***
+
 [OeScript](https://github.com/navicore/OeScript) is a networked tuplespace [coordination language](http://en.wikipedia.org/wiki/Linda_(coordination_language)) implementation supporting "read", "write", "take", leases, and transactions, but with the additional feature of "attachments".
 
 <img src="https://github.com/navicore/OeScript/blob/master/docs/diagrams/tmp/space.png"
