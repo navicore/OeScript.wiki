@@ -1,6 +1,6 @@
 ## Welcome
 
-[OeScript](https://github.com/navicore/OeScript) is a networked tuplespace [coordination language](http://en.wikipedia.org/wiki/Linda_(coordination_language)) implementation supporting "read", "write", "take", leases, and transactions, but with the additional feature of "content attachments".
+[OeScript](https://github.com/navicore/OeScript) is a networked tuplespace [coordination language](http://en.wikipedia.org/wiki/Linda_(coordination_language)) implementation supporting "read", "write", "take", leases, and transactions, but with the additional feature of "attachments".
 
 <img src="https://github.com/navicore/OeScript/blob/master/docs/diagrams/tmp/space.png"
  alt="Tuplespace" title="Tuplespace" align="right" />
