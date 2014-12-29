@@ -41,7 +41,7 @@ The minimal results from the OeScript project should be:
 
     Documentation of my effort to [test at scale](http://blog.cloudera.com/blog/2014/12/5-pitfalls-of-benchmarking-big-data-systems/) - I will be applying for all the free credits at GCE, AWS, and Digital Ocean that I can get and I will use them
 
-A bonus result will of coarse be realized if OeScript turns out to not be a windmill, to actually work - that it turns out to be a nice way to write parallel distributed programs.
+A bonus result will of coarse be realized if the challenge turns out to not be a windmill, that OeScript actually works - that it turns out to be a nice way to write parallel distributed programs.
 
 ## Contents
 
