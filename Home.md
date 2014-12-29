@@ -13,7 +13,7 @@
 <img src="https://github.com/navicore/OeScript/blob/master/docs/diagrams/tmp/space.png"
  alt="Tuplespace" title="Tuplespace" align="right" />
 
-There are serious challenges to building OeScript.  Tuplespaces that support future matching tend to have non-deterministic performance as the number of entries grow, are prone to race conditions and performance issues around the exclusive control of objects required by the "take" operator within a transaction, support for duplicates required by the "space as a bag" metaphor requires different indexing logic, etc...
+There are serious challenges to implementing OeScript.  Tuplespaces that support future matching tend to have non-deterministic performance as the number of entries grow, are prone to race conditions and performance issues around transactions and the exclusive control of objects required by the "take" operator, support for duplicates required by the "space as a bag" metaphor requires different indexing logic, etc...
 
 The primary purpose of the project is to learn.  The secondary purpose comes from the fact that I really want to program using OeScript - this is something I want to exist so that I can use it.
 
