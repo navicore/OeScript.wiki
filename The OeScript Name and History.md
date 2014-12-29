@@ -4,6 +4,6 @@ This is my third implementation of OeScript.
 
 The first was in 2004 in Java in support of an XMPP presence protocol implementation.  The [second](https://github.com/navicore/oescript_c) was in 2009 in C.  Both were embeddable libraries.  The C implementation supported many different language bindings.
 
-The first two OeScript implementations started out as [DSL](http://en.wikipedia.org/wiki/Domain-specific_language) API implementations similar to the way SQL is used from within host languages or as Javascript is used from within HTML, hence the "Script" in the name. This new OeScript implementation is realized as a code API rather than as a DSL.
+The first two OeScript implementations started out as [DSL](http://en.wikipedia.org/wiki/Domain-specific_language) API implementations similar to the way SQL is used from within host languages or as Javascript is used from within HTML, hence the "Script" in the name.
 
 The "Oe" part of the name comes from the years I worked as an independent software developer under the name OnExtent, LLC.  Extent is an old mainframe disk space concept.
