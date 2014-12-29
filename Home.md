@@ -6,8 +6,6 @@
 
 * _The OeScript software project is **UNDER CONSTRUCTION** and there is no usable product yet.  Watch these pages starting Jan 1, 2015 as OeScript gets designed and built._
 
-* _The sbt build system is in place now with full CI support via Travis CI and Bintray and Docker._
-
 ***
 
 [OeScript](https://github.com/navicore/OeScript) is a networked tuplespace [coordination language](http://en.wikipedia.org/wiki/Linda_(coordination_language)) implementation supporting "read", "write", "take", leases, and transactions, and with the additional feature of "attachments".
