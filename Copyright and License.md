@@ -1,4 +1,4 @@
-OeScript is copyright © 2014-2015 Ed Sweeney
+OeScript is copyright © 2009-2015 Ed Sweeney
 
 Licensed under the [Apache License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0) (the "License"); you may not use this software except in compliance with the License.
 
