@@ -93,6 +93,6 @@ ADD target/scala-2.11/oescript-http-assembly-* /opt/oescript/bin/
 
 This image's size is about halfway between the size of a regular Ubuntu 14.04 image that that of a busybox image.
 
-### Testing at Scale Infrastructure
+### Testing-at-Scale Infrastructure
 
 I'll be testing on [Google Compute Engine](https://cloud.google.com/compute/), [Amazon Web Services](http://aws.amazon.com/), and [Digital Ocean](https://www.digitalocean.com) with whatever credits I can get.  The containerized builds of the various supporting Open Source infrastructure products used will be published at [Docker Hub](https://hub.docker.com/u/navicore/).
