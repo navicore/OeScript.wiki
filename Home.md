@@ -48,3 +48,5 @@ A bonus result will of coarse be realized if the challenge turns out to not be a
 1. [[Project Infrastructure | Project Infrastructure]]
 
 1.  [[Features | Features]]
+
+1. [[Metrics Driven Development | https://github.com/navicore/OeScript/wiki/Metrics-Driven-Development]]
