@@ -10,4 +10,4 @@ An easy way to install and use Graphite is via this [docker image](https://githu
 
 Then http://<Docker Container Runner IP>:80
 
-See [this](https://github.com/hopsoft/docker-graphite-statsd#a-note-on-disk-space) for hints about disk space mapping.
+See [this](https://github.com/hopsoft/docker-graphite-statsd#a-note-on-disk-space) for guidance about disk space mapping.
