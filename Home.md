@@ -10,7 +10,7 @@
 
 [OeScript](https://github.com/navicore/OeScript) is a networked tuplespace [coordination language](http://en.wikipedia.org/wiki/Linda_(coordination_language)) implementation supporting "read", "write", "take", leases, and transactions, and with the additional feature of "attachments".
 
-<img src="https://github.com/navicore/OeScript/blob/master/docs/diagrams/tmp/space.png"
+<img src="https://github.com/navicore/OeScript/blob/gh-pages/diagrams/out/space.png"
  alt="Tuplespace" title="Tuplespace" align="right" />
 
 There are serious challenges to implementing OeScript.  Tuplespaces that support future matching tend to have non-deterministic performance as the number of entries grow, are prone to race conditions and performance issues around transactions and the exclusive control of objects required by the "take" operator, support for duplicates required by the "space as a bag" metaphor requires different indexing logic, etc...
