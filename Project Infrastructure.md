@@ -2,7 +2,7 @@
 
 OeScript is using free-for-Open-Source services [GitHub](https://github.com/navicore/OeScript), [Bintray](https://bintray.com/navicore/maven/), [Travis CI](https://travis-ci.org/navicore/OeScript), and [Docker Hub](https://hub.docker.com/u/navicore/).
 
-![OeScript Project Infrastructure](https://github.com/navicore/OeScript/blob/master/docs/diagrams/tmp/infrastructure.png)
+![OeScript Project Infrastructure](https://github.com/navicore/OeScript/blob/gh-pages/diagrams/out/infrastructure.png)
 
 ### SCM
 
